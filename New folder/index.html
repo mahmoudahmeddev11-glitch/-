@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لفاطمة ❤</title>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#2a0f2e;--plum:#4a1942;--rose:#e8487a;--blush:#ffd3df;--paper:#fff6f3;--ink:#3d1533}
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;background:radial-gradient(circle at 50% 0,var(--plum),var(--night) 70%);color:var(--blush);font-family:Tajawal,Tahoma,sans-serif;text-align:center;overflow-x:hidden}
+section{display:none;min-height:100vh;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:32px 20px 90px}
+section.on{display:flex}
+h1{font:700 clamp(2rem,9vw,3.4rem)/1.5 'Aref Ruqaa',serif}
+p{font-size:1.15rem;line-height:2}
+input{font:inherit;font-size:1.2rem;padding:12px;border-radius:12px;border:2px solid var(--rose);text-align:center;width:min(280px,90%);direction:ltr}
+button{font:700 1.15rem Tajawal,Tahoma,sans-serif;padding:12px 30px;border:0;border-radius:40px;background:var(--rose);color:#fff;cursor:pointer}
+#no{background:var(--paper);color:var(--ink);transition:left .2s,top .2s}
+.row{display:flex;gap:16px;justify-content:center;align-items:center;flex-wrap:wrap}
+#yes{transition:transform .3s}
+.big{font-size:5rem}
+#tease{min-height:4rem;font-weight:700;font-size:1.3rem}
+.letter{background:var(--paper);color:var(--ink);border-radius:6px;padding:30px 24px;max-width:520px;box-shadow:0 20px 50px #0007}
+.letter h1{color:var(--rose)}
+.letter p{margin-top:16px}
+#music{position:fixed;bottom:14px;left:14px;display:none;z-index:5}
+.heart{position:fixed;top:-30px;pointer-events:none;animation:fall 7s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.heart{display:none}#no,#yes{transition:none}}
+</style>
+</head>
+<body>
+
+<section class="on" id="lock">
+  <div class="big">🔐</div>
+  <h1>الصفحة دي ليكي إنتي بس</h1>
+  <p>اكتبي تاريخ أحلى يوم، يوم ما ارتبطنا</p>
+  <input id="pass" placeholder="يوم/شهر/سنة" inputmode="text" autocomplete="off">
+  <button id="open">افتحي</button>
+  <p id="err" role="alert"></p>
+</section>
+
+<section id="ask">
+  <div class="big" id="face">🥺</div>
+  <h1>فاطمة، بتحبيني ولا لا؟</h1>
+  <p id="tease" aria-live="polite"></p>
+  <div class="row">
+    <button id="yes">أيوه ❤</button>
+    <button id="no">لا</button>
+  </div>
+</section>
+
+<section id="love">
+  <div class="letter">
+    <h1>وأنا كمان بحبك يا فاطمة</h1>
+    <p>كنت عارف إنك هتدوسي أيوه، ما هو مكانش فيه اختيار تاني أصلاً 😂</p>
+    <p>أنا طلعت من السنة دي بأحسن حاجة، وبأكتر بقرة بحبها في الدنيا 🐄❤</p>
+    <p>من يوم 13/12 وأنا حاسس إن يومي ليه طعم تاني. ضحكتك بتفرق معايا، وكلامك بيهوّن عليا أي تعب.</p>
+    <p>أنا عارف إن الظروف بعدتنا وبقينا بعيد عن بعض، بس أنا جنبك، وفي ضهرك، ومعاكي. في فرحك قبل زعلك، وفي أي وقت تحتاجيني فيه.</p>
+    <p>المسافة بينا في الطريق بس، مش في القلب.</p>
+    <p>من ساعة ما بقيتي في حياتي وأنا بقيت أستنى رسالتك أكتر من أي حاجة، ورسالة واحدة منك كفاية تعدل يومي كله.</p>
+    <p>بحب ضحكتك، وبحب زعلك الصغير، وبحبك وإنتي مجنناني، وبحبك حتى وإنتي عاملة فيها تقيلة.</p>
+    <p>إنتي مش بس حبيبتي، إنتي صاحبتي، وأماني، وأول حد بفكر أحكيله لما يحصل حاجة حلوة أو وحشة.</p>
+    <p>كل ليلة بتمنى لو المسافة تختصر نفسها، وألاقيكي قدامي، وأقولك كل الكلام ده وأنا باصص في عينيكي.</p>
+    <p>مش بوعدك إن كل الأيام هتبقى سهلة، بس بوعدك إني هفضل ماسك إيدك فيها، حتى لو من بعيد.</p>
+    <p>ولو رجع بيا الزمن ألف مرة، هختارك إنتي في كل مرة.</p>
+    <p>فاطمة، أنا مش شاطر أوي في الكلام، بس لما الموضوع يخصك الكلام بيطلع لوحده.</p>
+    <p>إنتي الحاجة اللي بتخليني أبتسم للموبايل زي العبيط، والناس تبصلي ومش فاهمين حاجة.</p>
+    <p>لما ببقى تعبان بفتكرك فأرتاح، ولما بفرح بيبقى نفسي تكوني أول واحدة تعرف.</p>
+    <p>نفسي ييجي يوم نضحك فيه على المسافة دي وإحنا قاعدين جنب بعض، ونقول عدّيناها سوا.</p>
+    <p>ولحد ما اليوم ده ييجي، افتكري إن فيه واحد بيفكر فيكي، وبيدعيلك، ومستنيكي.</p>
+    <p><b>بحبك يا أحلى بقرة 😘</b></p>
+  </div>
+  <p>دوسي على قلبي</p>
+  <button id="kiss" aria-label="قلب">💗</button>
+  <p id="more" aria-live="polite"></p>
+</section>
+
+<button id="music">⏸ وقفي الأغنية</button>
+<audio id="song" src="love.mp3" loop preload="auto"></audio>
+
+<script>
+const $=id=>document.getElementById(id);
+function show(id){document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id===id));scrollTo(0,0)}
+
+/* الأغنية: love.mp3 جنب الصفحة */
+let playing=false;
+function play(){
+  playing=true;$('music').textContent='⏸ وقفي الأغنية';
+  $('song').play().catch(()=>{playing=false;$('music').textContent='▶ شغلي الأغنية'});
+}
+function stop(){playing=false;$('song').pause();$('music').textContent='▶ شغلي الأغنية'}
+$('music').onclick=()=>playing?stop():play();
+
+function unlock(){
+  const v=$('pass').value.replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/\D/g,'');
+  if(v==='13122026'){show('ask');$('music').style.display='block';play()}
+  else $('err').textContent='غلط! نسيتي اليوم ده؟ 😒 جربي تاني';
+}
+$('open').onclick=unlock;
+$('pass').onkeydown=e=>{if(e.key==='Enter')unlock()};
+
+const lines=['حبيني يا بت 😤','بتدوسي لا؟ إنتي قد الكلمة دي؟','الزرار زعل وهرب منك 🏃','طب والله لأزعل','هجيبلك شوكولاتة 🍫','وشاورما كمان، ها؟ 🌯','يا بقرة دوسي أيوه 🐄','إيدك وجعتك؟ أيوه أسهل','مفيش لا في القاموس 📕','خلاص هعيط 😭'];
+const faces=['😤','😒','😢','🥹','😭','🐄'];
+let n=0;
+function run(e){
+  e.preventDefault();
+  const b=$('no'),w=b.offsetWidth,h=b.offsetHeight;
+  if(b.parentNode!==$('ask'))$('ask').appendChild(b);
+  b.style.position='fixed';
+  b.style.left=10+Math.random()*(innerWidth-w-20)+'px';
+  b.style.top=10+Math.random()*(innerHeight-h-80)+'px';
+  $('tease').textContent=lines[n%lines.length];
+  $('face').textContent=faces[n%faces.length];
+  n++;
+  $('yes').style.transform='scale('+Math.min(1+n*.08,1.8)+')';
+}
+$('no').addEventListener('pointerenter',run);
+$('no').addEventListener('pointerdown',run);
+$('no').addEventListener('click',run);
+
+function hearts(c){
+  for(let i=0;i<c;i++){
+    const s=document.createElement('span');s.className='heart';
+    s.textContent=['❤','💕','🌹'][i%3];
+    s.style.left=Math.random()*95+'vw';s.style.animationDelay=Math.random()*3+'s';
+    s.style.fontSize=14+Math.random()*22+'px';
+    document.body.appendChild(s);setTimeout(()=>s.remove(),11000);
+  }
+}
+async function typeLetter(){
+  const els=[...document.querySelectorAll('.letter h1,.letter p')];
+  const texts=els.map(e=>e.textContent);
+  els.forEach(e=>{e.textContent='';e.style.display='none'});
+  for(let i=0;i<els.length;i++){
+    els[i].style.display='';
+    if(els[i].querySelector('b'))continue;
+    els[i].style.fontWeight=i===els.length-1?'700':'';
+    for(const c of Array.from(texts[i])){
+      els[i].textContent+=c;
+      await new Promise(r=>setTimeout(r,45));
+    }
+    const box=els[i].getBoundingClientRect();
+    if(box.bottom>innerHeight-60)scrollBy({top:box.bottom-innerHeight+120,behavior:'smooth'});
+    await new Promise(r=>setTimeout(r,350));
+  }
+}
+let typed=false;
+$('yes').onclick=()=>{show('love');hearts(40);if(!typed){typed=true;typeLetter()}};
+
+const sweet=['وحشتيني','إنتي أحلى حاجة حصلتلي','أنا في ضهرك دايماً','بحبك قد الدنيا','مستني اليوم اللي المسافة تخلص فيه'];
+let k=0;
+$('kiss').onclick=()=>{$('more').textContent=sweet[k++%sweet.length];hearts(12)};
+</script>
+</body>
+</html>
